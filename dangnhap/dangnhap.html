@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đăng nhập</title>
+
+    <!-- font awesome -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- favicon -->
+    <link
+      rel="icon"
+      type="image/vnd.microsoft.icon"
+      href="../asset/favicon/icon.png"
+    />
+
+    <!-- CSS -->
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="dangnhap.css">
+  
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav">
+          <ul class="nav-list">
+              <li class="nav-item#"><a href="../index.html"><div class="logo"></div></a></li>
+              <!-- link đến trang chủ -->
+              <li class="nav-item">
+                  <a href="../index.html" target="_self">Trang chủ</a>
+              </li>
+              <!-- link đến trang sản phẩm -->
+              <li class="nav-item">
+                  <a href="../sanpham_giohang/sanpham.html" target="_self">Sản phẩm</a>
+                  <ul class="sub-menu">                         
+                      <li class="sub-menu-item"><a href="../sanpham_giohang/sanpham.html" target="_self">Giày Flash Sale</a></li>
+                      <li class="sub-menu-item"><a href="../sanpham_giohang/sanpham.html" target="_self">Giày thể thao nam</a></li>
+                      <li class="sub-menu-item"><a href="../sanpham_giohang/sanpham.html" target="_self">Giày thể thao nữ</a></li>
+                  </ul>
+              </li>
+              <!-- link đến trang giới thiệu -->
+              <li class="nav-item">
+                  <a href="../gioithieu/gioithieu.html" target="_self">Giới thiệu</a>
+                  <ul class="sub-menu">
+                      <li class="sub-menu-item"><a href="../gioithieu/gioithieu.html" target="_self">Tổng quan hệ thống</a></li>
+                      <li class="sub-menu-item"><a href="../gioithieu/gioithieu.html" target="_self">Lịch sử phát triển</a></li>
+                  </ul>
+              </li>
+          </ul>   
+          <ul class="nav-list">
+              <!-- link đến trang giỏ hàng -->
+              <li class="nav-item"><a href="../sanpham_giohang/giohang.html" target="_self"><i class="fa-solid fa-cart-shopping"></i> Giỏ hàng</a></li>
+              <!-- link đến trang đăng ký và đăng nhập -->
+              <li class="nav-item">
+                  <a href="../dangky/dangky.html" target="_self">Đăng ký/Đăng nhập <i style="font-size: 24px;" class="fa-solid fa-circle-user"></i></a>
+                  <ul class="sub-menu">
+                      <li class="sub-menu-item"><a href="../dangky/dangky.html" target="_self">Đăng ký</a></li>
+                      <li class="sub-menu-item"><a href="../dangnhap/dangnhap.html" target="_self">Đăng nhập</a></li>
+                  </ul>
+              </li>
+          </ul>
+      </nav>           
+  </header>
+    <main>
+      <div class="main-login-wrapper">
+        <div class="main-login-container">
+          <div class="content-dn">
+            <h2>Đăng nhập</h2>
+            <form id="loginForm" action="#" method="post">
+              <input type="text" id="login-username" name="username" placeholder="Email" required />
+              <input type="password" id="login-password" name="password" placeholder="Mật khẩu" required />
+
+              <div class="options">
+                <label>
+                  <input type="checkbox" name="remember" />
+                  Ghi nhớ đăng nhập
+                </label>
+              </div>
+
+              <button type="submit">Đăng nhập</button>
+            </form>
+        
+            <div id="message"></div>
+
+            <div class="register">
+              Chưa có tài khoản? <a href="../dangky/dangky.html">Đăng ký ngay</a>
+            </div>
+
+            <div class="media-icon-container">
+              <a href="#" class="media-icon"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="media-icon"><i class="fab fa-google"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+
+    <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-columns">
+
+        <div class="footer-column-header">
+          <h2>G2 SNEAKER</h2>
+            </div>
+              <div class="column-content">
+                <p>Chuyên cung cấp giảy chính hãng với chất lượng hàng đầu. Cam kết 100% sản phẩm authentic.</p>
+                  <div class="media-icon-container">
+                    <a href="#" class="media-icon"><i class="fa-brands fa-facebook" style="margin-top: 10px;"></i></a>
+                    <a href="#" class="media-icon"><i class="fa-brands fa-instagram" style="margin-top: 10px;"></i></a>
+                    <a href="#" class="media-icon"><i class="fa-brands fa-square-twitter" style="margin-top: 10px;"></i></a>
+                    <a href="#" class="media-icon"><i class="fa-brands fa-shopify" style="margin-top: 10px;"></i></a>
+              </div>
+            </div>
+        </div>
+            
+        <div class="footer-columns">
+          <div class="footer-column-header">
+            <h2>DANH MỤC</h2>
+          </div>
+          <div class="column-content">
+            <ul>
+              <li><a class="effect" href="#">Giày Flash Sale</a></li>
+              <li><a class="effect" href="#">Giày Thể Thao Nam</a></li>
+              <li><a class="effect" href="#">Giày Thể Thao Nữ</a></li>
+            </ul>
+          </div>   
+        </div>
+
+        <div class="footer-columns">
+          <div class="footer-column-header">
+            <h2>HỖ TRỢ</h2>
+          </div>
+          <div class="column-content">
+            <ul>
+              <li><a class="effect" href="#">Chính sách đổi trả</a></li>
+              <li><a class="effect" href="#">Hướng dẫn mua hàng</a></li>
+              <li><a class="effect" href="#">Chính sách bảo mật</a></li>
+              <li><a class="effect" href="#">Điều khoản sử dụng</a></li>
+              <li><a class="effect" href="#">Câu hỏi thường gặp</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-columns">
+          <div class="footer-column-header">
+            <h2>LIÊN HỆ</h2>
+          </div>
+          <div class="column-content">
+            <ul>
+              <li><i class="connect-icon fas fa-map-marker-alt"></i> Đường 3 Tháng 2, Xuân Khánh, Ninh Kiều, Cần Thơ</li>
+              <li><i class="connect-icon fas fa-phone"></i> 123 456 789 (8:00 - 18:00)</li>
+              <li><i class="connect-icon fas fa-envelope"></i>contact@G2.vn</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="footer-columns">
+          <div class="footer-column-header">
+            <h2>THANH TOÁN</h2>
+          </div>
+          <div class="column-content">
+            <ul>
+              <li><a href="#" class="effect"><img src="../asset/gioi_thieu/vnpay_logo.webp" alt="VNPAY" style="width:100px;height:auto;border-radius:10px;box-shadow:0 2px 16px rgba(0,0,0,0.13);"></a></li>
+              <li><a href="#" class="effect"><img src="../asset/gioi_thieu/Logo_ninjavan.webp" alt="ninja" style="width:120px;height:auto;border-radius:10px;box-shadow:0 2px 16px rgba(0,0,0,0.13);"></a></li>
+              <li><a href="#" class="effect" class="next"><img src="../asset/gioi_thieu/momopay.webp" alt="mm" style="width:70px;height:auto;border-radius:10px;box-shadow:0 2px 16px rgba(0,0,0,0.13);"></a></li>
+              <li><a href="#" class="effect"><img src="../asset/gioi_thieu/shopeepay_logo.webp" alt="sp" style="width:100px;height:auto;border-radius:10px;box-shadow:0 2px 16px rgba(0,0,0,0.13);"></a></li>
+              <li><a href="#" class="effect"><img src="../asset/gioi_thieu/logo_zalopay_2.webp" alt="zalo" style="width:100px;height:auto;border-radius:5px;box-shadow:0 2px 16px rgba(0,0,0,0.13);"></a></li>
+            </ul>
+          </div>
+        </div>
+        </div>
+    </footer>
+
+    <script src="dangnhap.js"></script>
+  </body>
+</html>

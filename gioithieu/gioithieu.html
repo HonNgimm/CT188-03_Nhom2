@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới thiệu</title>
+
+    <!-- Thư viện icon Font Awesome -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Nhúng font chữ Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
+    <!-- Biểu tượng trang (favicon) -->
+    <link rel="icon" type="image/vnd.microsoft.icon" href="../asset/favicon/icon.png">
+
+    <!-- CSS reset và style chính -->
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="body">
+  <!-- Phần đầu trang: Header gồm slogan, menu, logo, nút burger cho mobile -->
+  <header class="header">
+    <nav class="nav">
+        <ul class="nav-list">
+            <li class="nav-item#"><a href="../index.html"><div class="logo"></div></a></li>
+            <!-- link đến trang chủ -->
+            <li class="nav-item">
+                <a href="../index.html" target="_self">Trang chủ</a>
+            </li>
+            <!-- link đến trang sản phẩm -->
+            <li class="nav-item">
+                <a href="../sanpham_giohang/sanpham.html" target="_self">Sản phẩm</a>
+                <ul class="sub-menu">                         
+                    <li class="sub-menu-item"><a href="../sanpham_giohang/sanpham.html" target="_self">Giày Flash Sale</a></li>
+                    <li class="sub-menu-item"><a href="../sanpham_giohang/sanpham.html" target="_self">Giày thể thao nam</a></li>
+                    <li class="sub-menu-item"><a href="../sanpham_giohang/sanpham.html" target="_self">Giày thể thao nữ</a></li>
+                </ul>
+            </li>
+            <!-- link đến trang giới thiệu -->
+            <li class="nav-item">
+                <a href="../gioithieu/gioithieu.html" target="_self">Giới thiệu</a>
+                <ul class="sub-menu">
+                    <li class="sub-menu-item"><a href="../gioithieu/gioithieu.html" target="_self">Tổng quan hệ thống</a></li>
+                    <li class="sub-menu-item"><a href="../gioithieu/gioithieu.html" target="_self">Lịch sử phát triển</a></li>
+                </ul>
+            </li>
+        </ul>   
+        <ul class="nav-list">
+            <!-- link đến trang giỏ hàng -->
+            <li class="nav-item"><a href="../sanpham_giohang/giohang.html" target="_self"><i class="fa-solid fa-cart-shopping"></i> Giỏ hàng</a></li>
+            <!-- link đến trang đăng ký và đăng nhập -->
+            <li class="nav-item">
+                <a href="../dangky/dangky.html" target="_self">Đăng ký/Đăng nhập <i style="font-size: 24px;" class="fa-solid fa-circle-user"></i></a>
+                <ul class="sub-menu">
+                    <li class="sub-menu-item"><a href="../dangky/dangky.html" target="_self">Đăng ký</a></li>
+                    <li class="sub-menu-item"><a href="../dangnhap/dangnhap.html" target="_self">Đăng nhập</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>           
+</header>
+    <!-- Phần nội dung chính của trang -->
+    <main class="main">         
+         <!-- Section: Giới thiệu về Nhen Authentic -->
+   <section class="about-section">
+    <div class="container">
+      <h2 class="section-title">Giới thiệu về <strong style="font-style:italic;">G2 SNEAKER</strong></h2>
+      <div class="about-history-row" style="display:flex;align-items:center;gap:48px;margin:48px 0;">
+        <div style="flex:1;display:flex;align-items:center;">
+          <p style="margin:0;font-size:2.1rem;line-height:1.5;"><strong style="font-size:2.3rem;">Lịch sử hình thành:</strong> Shop G2 SNEAKER được ra đời năm 2024 với mục tiêu mang đến cho giới trẻ những đôi giày đẹp, chất lượng và hợp xu hướng mà giá vẫn phải chăng. Ban đầu chỉ là một cửa hàng nhỏ chuyên các mẫu sneaker cơ bản, G2 dần mở rộng và cập nhật thêm nhiều dòng giày mới, phong cách hơn. Nhờ sự tin tưởng của khách hàng, G2 đã phát triển thành điểm đến quen thuộc cho những ai yêu thích giày đẹp, bền và chuẩn trend.</p>
+        </div>
+        <div style="flex-shrink:0;text-align:center;display:flex;align-items:center;justify-content:center;">
+          <img src="../asset/gioi_thieu/cua-hang.png" alt="LS shop" style="width:450px;height:auto;border-radius:18px;box-shadow:0 2px 16px rgba(0,0,0,0.13);">
+        </div>
+      </div>
+
+    <div class="about-vision-row" style="display:flex;align-items:center;gap:48px;margin:48px 0;">
+      <div style="flex-shrink:0;text-align:center;display:flex;align-items:center;justify-content:center;">
+        <img src="../asset/gioi_thieu/shop-giay-2hand-chat-luong.jpg" alt="anh shop" style="width:450px;height:auto;border-radius:18px;box-shadow:0 2px 16px rgba(0,0,0,0.13);">
+      </div>
+      <div style="flex:1;display:flex;align-items:center;">
+        <p style="margin:0;font-size:2.1rem;line-height:1.5;"><strong style="font-size:2.3rem;">Tầm nhìn:</strong> G2 SNEAKER hướng đến việc trở thành thương hiệu giày uy tín hàng đầu dành cho giới trẻ, nơi mà ai cũng có thể tìm được đôi giày thể hiện đúng cá tính và phong cách riêng của mình. Ngoài ra, G2 cung cấp sản phẩm chất lượng với mức giá hợp lý, không ngừng cập nhật xu hướng thời trang giày mới nhất nhằm mang lại trải nghiệm mua sắm thoải mái, thân thiện và tin cậy cho mọi khách hàng.</p>
+      </div>
+    </div>
+
+  <div class="about-future-row" style="display:flex;align-items:center;gap:48px;margin:48px 0;">
+    <div style="flex:1;display:flex;align-items:center;">
+      <p style="margin:0;font-size:2.1rem;line-height:1.5;">Đến nay, <strong>G2 SNEAKER</strong> tự hào là điểm đến quen thuộc, nơi bạn có thể tìm thấy:
+      <br>- Sneaker: Các dòng giày thể thao năng động, từ cổ điển đến hiện đại, phục vụ mọi nhu cầu từ đi học, đi làm đến tập luyện.
+      <br>- Giày thời trang: Những mẫu giày bắt kịp các xu hướng mới nhất trên thế giới, giúp bạn luôn nổi bật và dẫn đầu phong cách.
+      <br>- Chất lượng ưu việt: Mỗi sản phẩm tại G2 SNEAKER đều trải qua quy trình kiểm tra nghiêm ngặt, đảm bảo độ bền bỉ, thoải mái và sự an toàn tuyệt đối.</p>
+    </div>
+    <div style="flex-shrink:0;text-align:center;display:flex;align-items:center;justify-content:center;">
+      <img src="../asset/gioi_thieu/khach_chon_do.png" alt="Khach lua do" style="width:500px;height:auto;border-radius:18px;box-shadow:0 2px 16px rgba(0,0,0,0.13);">
+    </div>
+  </div>
+
+  <p style="font-size:2.1rem">G2 SNEAKER tin rằng, với một đôi giày phù hợp, bạn đã sẵn sàng chinh phục mọi thử thách và khám phá thế giới. Hãy để G2 đồng hành cùng bạn trên mọi nẻo đường!</p>
+
+    </div>
+  </div>
+</section>
+
+<!-- Section: Đánh giá từ khách hàng -->
+<section class="about-section">
+  <div class="container">
+    <!-- Tiêu đề và mô tả đánh giá -->
+    <h2 class="section-title">Đánh giá nổi bật từ khách hàng</h2>
+    <p class="reviews-subtitle">Những gì khách hàng nói về chúng tôi</p>
+    
+    <div class="reviews-grid">
+      <!-- Review 1: Đánh giá của khách hàng -->
+      <div class="review-card">
+        <div class="review-header">
+          <div class="reviewer-info">
+            <div class="reviewer-avatar">
+              <i class="fa-solid fa-user"></i>
+            </div>
+            <div class="reviewer-details">
+              <h4 class="reviewer-name">Fan MU</h4>
+              <div class="review-stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+          </div>
+          <div class="review-date">1 ngày trước</div>
+        </div>
+        <div class="review-content">
+          <p>“Đặt giày mà hồi hộp như chờ MU đá chung kết. Nhận hàng rồi thì chất lượng vượt kỳ vọng, đáng đồng tiền luôn!”</p>
+        </div>
+      </div>
+
+      <!-- Review 2: Đánh giá của khách hàng -->
+      <div class="review-card">
+        <div class="review-header">
+          <div class="reviewer-info">
+            <div class="reviewer-avatar">
+              <i class="fa-solid fa-user"></i>
+            </div>
+            <div class="reviewer-details">
+              <h4 class="reviewer-name">Vũ Duy Linh</h4>
+              <div class="review-stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+          </div>
+          <div class="review-date">1 tháng trước</div>
+        </div>
+        <div class="review-content">
+          <p>“Giày đẹp hơn mong đợi luôn! Form chuẩn, mang lên êm chân, đóng gói kỹ nữa. Sẽ còn ủng hộ G2 dài dài.”</p>
+        </div>
+      </div>
+
+      <!-- Review 3: Đánh giá của khách hàng -->
+      <div class="review-card">
+        <div class="review-header">
+          <div class="reviewer-info">
+            <div class="reviewer-avatar">
+              <i class="fa-solid fa-user"></i>
+            </div>
+            <div class="reviewer-details">
+              <h4 class="reviewer-name">Đăng Lý</h4>
+              <div class="review-stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+              </div>
+            </div>
+          </div>
+          <div class="review-date">3 tuần trước</div>
+        </div>
+        <div class="review-content">
+          <p>“Shop tư vấn nhiệt tình, giao hàng nhanh. Mình mang thử cả ngày mà không bị đau chân, chất lượng quá ổn so với giá.”</p>
+        </div>
+      </div>
+
+      <!-- Review 4: Đánh giá của khách hàng -->
+      <div class="review-card">
+        <div class="review-header">
+          <div class="reviewer-info">
+            <div class="reviewer-avatar">
+              <i class="fa-solid fa-user"></i>
+            </div>
+            <div class="reviewer-details">
+              <h4 class="reviewer-name">Chim sẻ đi nắng</h4>
+              <div class="review-stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+          </div>
+          <div class="review-date">1 tuần trước</div>
+        </div>
+        <div class="review-content">
+          <p>"Mua áo bóng đá cho vợ, chất lượng vải tốt, form đẹp. Giao hàng đúng hẹn và đóng gói cẩn thận. Sẽ ủng hộ shop dài dài!"</p>
+        </div>
+      </div>
+
+      <!-- Review 5: Đánh giá của khách hàng -->
+      <div class="review-card">
+        <div class="review-header">
+          <div class="reviewer-info">
+            <div class="reviewer-avatar">
+              <i class="fa-solid fa-user"></i>
+            </div>
+            <div class="reviewer-details">
+              <h4 class="reviewer-name">Brother Hai</h4>
+              <div class="review-stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+          </div>
+          <div class="review-date">2 ngày trước</div>
+        </div>
+        <div class="review-content">
+          <p>"Shop uy tín, sản phẩm chính hãng như cam kết. Đã mua nhiều lần và luôn hài lòng. Khuyến mãi thường xuyên và giá cả cạnh tranh."</p>
+        </div>
+      </div>
+
+      <!-- Review 6: Đánh giá của khách hàng -->
+      <div class="review-card">
+        <div class="review-header">
+          <div class="reviewer-info">
+            <div class="reviewer-avatar">
+              <i class="fa-solid fa-user"></i>
+            </div>
+            <div class="reviewer-details">
+              <h4 class="reviewer-name">Fan T1</h4>
+              <div class="review-stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+          </div>
+          <div class="review-date">3 ngày trước</div>
+        </div>
+        <div class="review-content">
+          <p>"Dịch vụ khách hàng tuyệt vời! Mang êm chân, mượt như Faker gánh team"</p>
+        </div>
+      </div>
+    </div>
+    <!-- Thống kê đánh giá -->
+    
+  </div>
+</section>
+
+<!-- Section: Liên hệ với chúng tôi -->
+<section id="contact">
+    <h1 class="section-title">Liên hệ với chúng tôi</h1>
+  <div class="contact-container">
+    <!-- Bên trái: Thông tin liên hệ và form -->
+    <div class="contact-left">
+        <p><i class="fa fa-map"></i> Địa chỉ: Đường 3 Tháng 2, Xuân Khánh, Ninh Kiều, Cần Thơ</p>
+        <p><i class="fa fa-envelope"></i> Email: contact@G2.vn</p>
+        <p><i class="fa fa-phone"></i> Điện thoại: 0123 456 789</p>
+
+        <div class="contact-form">
+            <h2>Gửi thắc mắc </h2>
+            <form>
+                <div>
+                    <label for="user">Họ tên <span class="required">*</span></label>
+                    <input type="text" name="user" id="user" placeholder="Nhập họ tên" required aria-describedby="user-help" autocomplete="name">
+                    <small id="user-help" class="form-help">Vui lòng nhập họ tên đầy đủ</small>
+                </div>
+                <div>
+                    <label for="tel">Số điện thoại <span class="required">*</span></label>
+                    <input type="tel" name="tel" id="tel" placeholder="Nhập số điện thoại" required aria-describedby="tel-help" autocomplete="tel">
+                    <small id="tel-help" class="form-help">Ví dụ: 0901 234 567</small>
+                </div>
+                <div>
+                    <label for="email">Email <span class="required">*</span></label>
+                    <input type="text" name="email" id="email" placeholder="Nhập email" required  aria-describedby="email-help" autocomplete="email">
+                    <small id="email-help" class="form-help">Ví dụ: example@email.com</small>
+                </div>
+                <div>
+                    <label for="content">Nội dung <span class="required">*</span></label>
+                    <textarea name="content" id="content" cols="5" rows="5" placeholder="Nhập nội dung" required aria-describedby="content-help"></textarea>
+                    <small id="content-help" class="form-help">Mô tả chi tiết thắc mắc của bạn</small>
+                </div>
+                <div>
+                    <button>
+                        <div class="svg-wrapper-1">
+                            <div class="svg-wrapper">
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    viewBox="0 0 24 24"
+                                    width="24"
+                                    height="24"
+                                >
+                                    <path fill="none" d="M0 0h24v24H0z"></path>
+                                    <path
+                                        fill="currentColor"
+                                        d="M1.946 9.315c-.522-.174-.527-.455.01-.634l19.087-6.362c.529-.176.832.12.684.638l-5.454 19.086c-.15.529-.455.547-.679.045L12 14l6-8-8 6-8.054-2.685z"
+                                    ></path>
+                                </svg>
+                            </div>
+                        </div>
+                        <span>Gửi</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <!-- Bên phải -->
+    <div class="contact-map">
+      <img src="../asset/logo/logo_new.jpg" alt="Khach lua do" style="width:500px;height:auto;border-radius:18px;box-shadow:0 2px 16px rgba(0,0,0,0.13);">
+  </div>
+</div>
+
+<!-- Các dịch vụ nổi bật của shop -->
+<div class="service-features">
+  <div class="service-feature">
+    <i class="fa fa-box"></i>
+    <h4>Giao hàng nhanh chóng và an toàn</h4>
+    <p>Giao hàng toàn quốc và quốc tế đảm bảo sản phẩm đến tay khách hàng an toàn, đúng hẹn.</p>
+  </div>
+  <div class="service-feature">
+    <i class="fa fa-money-bill-transfer"></i>
+    <h4>Hoàn trả miễn phí</h4>
+    <p>Miễn phí đổi trả trong 30 ngày đối với sản phẩm lỗi từ nhà sản xuất hoặc lỗi từ shop.</p>
+  </div>
+  <div class="service-feature">
+    <i class="fa fa-phone-volume"></i>
+    <h4>Hỗ trợ khách hàng</h4>
+    <p>Tư vấn tận tình qua Zalo, Facebook hoặc hotline: 0123 456 789.</p>
+  </div>
+  <div class="service-feature">
+    <i class="fa fa-money-bill-wave"></i>
+    <h4>Thanh toán linh hoạt</h4>
+    <p>Hỗ trợ chuyển khoản, tiền mặt và trả góp 0% lãi suất cho đơn hàng từ 2 triệu đồng.</p>
+  </div>
+</div>
+
+</section>
+
+</main>
+
+<!-- Phần chân trang: Footer chứa thông tin, liên hệ, danh mục, hỗ trợ -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-columns">
+
+        <div class="footer-column-header">
+          <h2>G2 SNEAKER</h2>
+            </div>
+              <div class="column-content">
+                <p>Chuyên cung cấp giảy chính hãng với chất lượng hàng đầu. Cam kết 100% sản phẩm authentic.</p>
+                  <div class="media-icon-container">
+                    <a href="#" class="media-icon"><i class="fa-brands fa-facebook" style="margin-top: 10px;"></i></a>
+                    <a href="#" class="media-icon"><i class="fa-brands fa-instagram" style="margin-top: 10px;"></i></a>
+                    <a href="#" class="media-icon"><i class="fa-brands fa-square-twitter" style="margin-top: 10px;"></i></a>
+                    <a href="#" class="media-icon"><i class="fa-brands fa-shopify" style="margin-top: 10px;"></i></a>
+              </div>
+            </div>
+        </div>
+            
+        <div class="footer-columns">
+          <div class="footer-column-header">
+            <h2>DANH MỤC</h2>
+          </div>
+          <div class="column-content">
+            <ul>
+              <li><a class="effect" href="#">Giày Flash Sale</a></li>
+              <li><a class="effect" href="#">Giày Thể Thao Nam</a></li>
+              <li><a class="effect" href="#">Giày Thể Thao Nữ</a></li>
+            </ul>
+          </div>   
+        </div>
+
+        <div class="footer-columns">
+          <div class="footer-column-header">
+            <h2>HỖ TRỢ</h2>
+          </div>
+          <div class="column-content">
+            <ul>
+              <li><a class="effect" href="#">Chính sách đổi trả</a></li>
+              <li><a class="effect" href="#">Hướng dẫn mua hàng</a></li>
+              <li><a class="effect" href="#">Chính sách bảo mật</a></li>
+              <li><a class="effect" href="#">Điều khoản sử dụng</a></li>
+              <li><a class="effect" href="#">Câu hỏi thường gặp</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-columns">
+          <div class="footer-column-header">
+            <h2>LIÊN HỆ</h2>
+          </div>
+          <div class="column-content">
+            <ul>
+              <li><i class="connect-icon fas fa-map-marker-alt"></i> Đường 3 Tháng 2, Xuân Khánh, Ninh Kiều, Cần Thơ</li>
+              <li><i class="connect-icon fas fa-phone"></i> 123 456 789 (8:00 - 18:00)</li>
+              <li><i class="connect-icon fas fa-envelope"></i>contact@G2.vn</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="footer-columns">
+          <div class="footer-column-header">
+            <h2>THANH TOÁN</h2>
+          </div>
+          <div class="column-content">
+            <ul>
+              <li><a href="#" class="effect"><img src="../asset/gioi_thieu/vnpay_logo.webp" alt="VNPAY" style="width:100px;height:auto;border-radius:10px;box-shadow:0 2px 16px rgba(0,0,0,0.13);"></a></li>
+              <li><a href="#" class="effect"><img src="../asset/gioi_thieu/Logo_ninjavan.webp" alt="ninja" style="width:120px;height:auto;border-radius:10px;box-shadow:0 2px 16px rgba(0,0,0,0.13);"></a></li>
+              <li><a href="#" class="effect" class="next"><img src="../asset/gioi_thieu/momopay.webp" alt="mm" style="width:70px;height:auto;border-radius:10px;box-shadow:0 2px 16px rgba(0,0,0,0.13);"></a></li>
+              <li><a href="#" class="effect"><img src="../asset/gioi_thieu/shopeepay_logo.webp" alt="sp" style="width:100px;height:auto;border-radius:10px;box-shadow:0 2px 16px rgba(0,0,0,0.13);"></a></li>
+              <li><a href="#" class="effect"><img src="../asset/gioi_thieu/logo_zalopay_2.webp" alt="zalo" style="width:100px;height:auto;border-radius:5px;box-shadow:0 2px 16px rgba(0,0,0,0.13);"></a></li>
+            </ul>
+          </div>
+        </div>
+        </div>
+    </footer>
+
+    <!-- Popup thông báo gửi thành công khi gửi form liên hệ -->
+    <div id="success-popup" style="display:none; position:fixed; top:30%; left:50%; transform:translate(-50%,-50%); background:#fff; border-radius:10px; box-shadow:0 2px 16px rgba(0,0,0,0.2); padding:48px 64px; z-index:9999; text-align:center; min-width:340px; max-width:90vw;" role="dialog" aria-labelledby="popup-title" aria-describedby="popup-message">
+      <div id="popup-title" style="font-size:2.4rem; color:green; margin-bottom:18px;">✅ Gửi thắc mắc thành công!</div>
+      <div id="popup-message" style="font-size:1.5rem; margin-bottom:22px;">Chúng tôi sẽ phản hồi sớm.</div>
+      <button onclick="closePopup()" style="margin-top:12px; padding:12px 32px; background:#222; color:#fff; border:none; border-radius:6px; font-size:1.2rem; cursor:pointer;" aria-label="Đóng thông báo">Đóng</button>
+    </div>   
+    <div id="error-popup" style="display:none; position:fixed; top:30%; left:50%; transform:translate(-50%,-50%); background:#fff; border-radius:10px; box-shadow:0 2px 16px rgba(0,0,0,0.2); padding:48px 64px; z-index:9999; text-align:center; min-width:340px; max-width:90vw;" role="alertdialog" aria-labelledby="error-title" aria-describedby="error-message">
+      <div id="error-title" style="font-size:2.4rem; color:red; margin-bottom:18px;">❌ Số điện thoại không hợp lệ!</div>
+      <div id="error-message" style="font-size:1.5rem; margin-bottom:22px;">Vui lòng nhập đúng định dạng số điện thoại (ví dụ: 0901 234 567).</div>
+      <button onclick="closeErrorPopup()" style="margin-top:12px; padding:12px 32px; background:#222; color:#fff; border:none; border-radius:6px; font-size:1.2rem; cursor:pointer;" aria-label="Đóng thông báo">Đóng</button>
+    </div>
+    <div id="email-error-popup" style="display:none; position:fixed; top:30%; left:50%; transform:translate(-50%,-50%); background:#fff; border-radius:10px; box-shadow:0 2px 16px rgba(0,0,0,0.2); padding:48px 64px; z-index:9999; text-align:center; min-width:340px; max-width:90vw;" role="alertdialog" aria-labelledby="email-error-title" aria-describedby="email-error-message">
+      <div id="email-error-title" style="font-size:2.4rem; color:red; margin-bottom:18px;">❌ Email không hợp lệ!</div>
+      <div id="email-error-message" style="font-size:1.5rem; margin-bottom:22px;">Vui lòng nhập đúng định dạng email (ví dụ: example@email.com).</div>
+      <button onclick="closeEmailErrorPopup()" style="margin-top:12px; padding:12px 32px; background:#222; color:#fff; border:none; border-radius:6px; font-size:1.2rem; cursor:pointer;" aria-label="Đóng thông báo">Đóng</button>
+    </div>
+    <script src="gioithieu.js"></script>
+</body>
+</html>

@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sản phẩm</title>
+
+    <!-- font awesome -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- fonts -->
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
+    <!-- favicon -->
+    <link rel="icon" type="image/vnd.microsoft.icon" href="../asset/favicon/icon.png">
+    <!-- CSS -->
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="sanpham.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <ul class="nav-list">
+                <li class="nav-item#"><a href="../index.html"><div class="logo"></div></a></li>
+                <!-- link đến trang chủ -->
+                <li class="nav-item">
+                    <a href="../index.html" target="_self">Trang chủ</a>
+                </li>
+                <!-- link đến trang sản phẩm -->
+                <li class="nav-item">
+                    <a href="../sanpham_giohang/sanpham.html" target="_self">Sản phẩm</a>
+                    <ul class="sub-menu">                         
+                        <li class="sub-menu-item"><a href="../sanpham_giohang/sanpham.html" target="_self">Giày Flash Sale</a></li>
+                        <li class="sub-menu-item"><a href="../sanpham_giohang/sanpham.html" target="_self">Giày thể thao nam</a></li>
+                        <li class="sub-menu-item"><a href="../sanpham_giohang/sanpham.html" target="_self">Giày thể thao nữ</a></li>
+                    </ul>
+                </li>
+                <!-- link đến trang giới thiệu -->
+                <li class="nav-item">
+                    <a href="../gioithieu/gioithieu.html" target="_self">Giới thiệu</a>
+                    <ul class="sub-menu">
+                        <li class="sub-menu-item"><a href="../gioithieu/gioithieu.html" target="_self">Tổng quan hệ thống</a></li>
+                        <li class="sub-menu-item"><a href="../gioithieu/gioithieu.html" target="_self">Lịch sử phát triển</a></li>
+                    </ul>
+                </li>
+            </ul>   
+            <ul class="nav-list">
+                <!-- link đến trang giỏ hàng -->
+                <li class="nav-item"><a href="../sanpham_giohang/giohang.html" target="_self"><i class="fa-solid fa-cart-shopping"></i> Giỏ hàng</a></li>
+                <!-- link đến trang đăng ký và đăng nhập -->
+                <li class="nav-item">
+                    <a href="../dangky/dangky.html" target="_self">Đăng ký/Đăng nhập <i style="font-size: 24px;" class="fa-solid fa-circle-user"></i></a>
+                    <ul class="sub-menu">
+                        <li class="sub-menu-item"><a href="../dangky/dangky.html" target="_self">Đăng ký</a></li>
+                        <li class="sub-menu-item"><a href="../dangnhap/dangnhap.html" target="_self">Đăng nhập</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>           
+    </header>
+    
+    <main class="product-page">
+        <div class="filter-fav">
+            <div class="favorite-tag">
+                <i class="fa-solid fa-heart"></i> 
+                <span>Yêu thích</span>
+            </div>
+            <div class="filter-bar">
+                <label for="sort">Sắp xếp: </label>
+                <select id="sort">
+                    <option value="default">Mặc định</option>
+                    <option value="price-asc">Giá tăng dần</option>
+                    <option value="price-desc">Giá giảm dần</option>
+                    <option value="name">Tên (A-Z)</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+            <div class="product-card" data-name="GIÀY BỐT MÙA ĐÔNG CLOT x ADIDAS" data-price="895840" data-id="1" data-type="giày thể thao Adidas">
+                <div class="flash-image-container">
+                    <img src="./images/A1.avif" alt="GIÀY BỐT MÙA ĐÔNG CLOT x ADIDAS">
+                    <span class="discount-badge">-60%</span>
+                    <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                </div>
+                <h3 class="flash-title">GIÀY BỐT MÙA ĐÔNG CLOT x ADIDAS</h3>
+                <div class="flash-price">
+                    <span class="original-price">6300000</span>
+                    <span class="sale-price">3780000</span>
+                </div>
+                <button class="add-to-cart-btn">Thêm vào giỏ</button>
+            </div>
+
+            <div class="product-card" data-name="GIÀY BUỘC DÂY ADIDAS TAEKWONDO" data-price="1213100" data-id="2" data-type="giày thể thao Adidas">
+                <div class="flash-image-container">
+                    <img src="./images/A2.avif" alt="GIÀY BUỘC DÂY ADIDAS TAEKWONDO">
+                    <span class="discount-badge">-20</span>
+                    <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                </div>
+                <h3 class="flash-title">GIÀY BUỘC DÂY ADIDAS TAEKWONDO</h3>
+                <div class="flash-price">
+                    <span class="original-price">2400000</span>
+                    <span class="sale-price">1900000</span>
+                </div>
+                <button class="add-to-cart-btn">Thêm vào giỏ</button>
+            </div>
+            
+            <div class="product-card" data-name="GIÀY F50 Sala SP CONSORTIUM" data-price="522600" data-id="3" data-type="giày thể thao Adidas">
+                <div class="flash-image-container">
+                    <img src="./images/A3.avif" alt="GIÀY F50 Sala SP CONSORTIUM">
+                    <span class="discount-badge">-10%</span>
+                    <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                </div>
+                <h3 class="flash-title">GIÀY F50 Sala SP CONSORTIUM</h3>
+                <div class="flash-price">
+                    <span class="original-price">3000000</span>
+                    <span class="sale-price">2700000</span>
+                </div>
+                <button class="add-to-cart-btn">Thêm vào giỏ</button>
+            </div>
+            
+            <div class="product-card" data-name="GIÀY THỂ THAO ADIDAS GAZELLE MÀU ĐỎ" data-price="671880" data-id="4" data-type="giày thể thao Adidas">
+                <div class="flash-image-container">
+                    <img src="./images/A4.avif" alt="GIÀY THỂ THAO ADIDAS GAZELLE MÀU ĐỎ">
+                    <span class="discount-badge">-10%</span>
+                    <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                </div>
+                <h3 class="flash-title">GIÀY THỂ THAO ADIDAS GAZELLE MÀU ĐỎ</h3>
+                <div class="flash-price">
+                    <span class="original-price">2500000</span>
+                    <span class="sale-price">2250000</span>
+                </div>
+                <button class="add-to-cart-btn">Thêm vào giỏ</button>
+            </div>
+
+            <div class="product-card" data-name="GIÀY ADIDAS SAMBA OG 'DARK BROWN WHITE" data-price="567360" data-id="5" data-type="giày thể thao Adidas">
+                <div class="flash-image-container">
+                    <img src="./images/A5.avif" alt="GIÀY ADIDAS SAMBA OG 'DARK BROWN WHITE'">
+                    <span class="discount-badge">-50%</span>
+                    <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                </div>
+                <h3 class="flash-title">GIÀY ADIDAS SAMBA OG 'DARK BROWN WHITE'</h3>
+                <div class="flash-price">
+                    <span class="original-price">4000000</span>
+                    <span class="sale-price">2000000</span>
+                </div>
+                <button class="add-to-cart-btn">Thêm vào giỏ</button>
+            </div>
+
+            <div class="product-card" data-name="GIÀY ADIDAS SUPERSTAR" data-price="1679700" data-id="6" data-type="giày thể thao Adidas">
+                <div class="flash-image-container">
+                    <img src="./images/A6.avif" alt="GIÀY ADIDAS SUPERSTAR">
+                    <span class="discount-badge">-10%</span>
+                    <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                </div>
+                <h3 class="flash-title">GIÀY ADIDAS SUPERSTAR</h3>
+                <div class="flash-price">
+                    <span class="original-price">3000000</span>
+                    <span class="sale-price">2700000</span>
+                </div>
+                <button class="add-to-cart-btn">Thêm vào giỏ</button>
+            </div>
+
+            <div class="product-card" data-name="GIÀY ADIDAS VL COURT 2.0" data-price="1213100" data-id="7" data-type="giày thể thao Adidas">
+                <div class="flash-image-container">
+                    <img src="./images/A7.avif" alt="GIÀY ADIDAS VL COURT 2.0">
+                    <span class="discount-badge">-50%</span>
+                    <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                </div>
+                <h3 class="flash-title">GIÀY ADIDAS VL COURT 2.0</h3>
+                <div class="flash-price">
+                    <span class="original-price">3000000</span>
+                    <span class="sale-price">1500000</span>
+                </div>
+                <button class="add-to-cart-btn">Thêm vào giỏ</button>
+            </div>
+
+            <div class="product-card" data-name="GIÀY ADIDAS D.O.N ISSUE 7 'CAMP" data-price="671880" data-id="8" data-type="giày thể thao Adidas">
+                <div class="flash-image-container">
+                    <img src="./images/A8.avif" alt="GIÀY ADIDAS D.O.N ISSUE 7 'CAMP">
+                    <span class="discount-badge">-20%</span>
+                    <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                </div>
+                <h3 class="flash-title">GIÀY ADIDAS D.O.N ISSUE 7 'CAMP</h3>
+                <div class="flash-price">
+                    <span class="original-price">3500000</span>
+                    <span class="sale-price">2800000</span>
+                </div>
+                <button class="add-to-cart-btn">Thêm vào giỏ</button>
+            </div>
+            
+            <div class="product-card" data-name="GIÀY NIKE JORDAN 1 MID SE MEN'S" data-price="479000" data-id="9" data-type="giày thể thao Nike">
+                <div class="flash-image-container">
+                    <img src="./images/N1.png" alt="GIÀY NIKE JORDAN 1 MID SE MEN'S">
+                    <span class="discount-badge">-20%</span>
+                    <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                </div>
+                <h3 class="flash-title">GIÀY NIKE JORDAN 1 MID SE MEN'S</h3>
+                <div class="flash-price">
+                    <span class="original-price">2500000</span>
+                    <span class="sale-price">2000000</span>
+                </div>
+                <button class="add-to-cart-btn">Thêm vào giỏ</button>
+            </div>
+            
+            <div class="product-card" data-name="GIÀY NIKE AIR FORCE LOW 1 MÀU TRẮNG" data-price="1199000" data-id="10" data-type="giày thể thao Nike">
+                <div class="flash-image-container">
+                    <img src="./images/N2.png" alt="GIÀY NIKE AIR FORCE LOW 1 MÀU TRẮNG">
+                    <span class="discount-badge">-20%</span>
+                    <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                </div>
+                <h3 class="flash-title">GIÀY NIKE AIR FORCE LOW 1 MÀU TRẮNG</h3>
+                <div class="flash-price">
+                    <span class="original-price">3000000</span>
+                    <span class="sale-price">2400000</span>
+                </div>
+                <button class="add-to-cart-btn">Thêm vào giỏ</button>
+            </div>
+
+            <div class="product-card" data-name="GIÀY NIKE AIR FORCE LOW 'WHITE REDSOLE" data-price="1439000" data-id="11" data-type="giày thể thao Nike">
+                <div class="flash-image-container">
+                    <img src="./images/N3.png" alt="GIÀY NIKE AIR FORCE LOW 'WHITE REDSOLE">
+                    <span class="discount-badge">-15%</span>
+                    <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                </div>
+                <h3 class="flash-title">GIÀY NIKE AIR FORCE LOW 'WHITE REDSOL"</h3>
+                <div class="flash-price">
+                    <span class="original-price">10660000</span>
+                    <span class="sale-price">8999000</span>
+                </div>
+                <button class="add-to-cart-btn">Thêm vào giỏ</button>
+            </div>
+            
+            <div class="product-card" data-name="GIÀY NIKE BLAZER MID '77 VINTAGE - UNIVERSITY RED" data-price="1499000" data-id="12" data-type="giày thể thao Nike">
+                <div class="flash-image-container">
+                    <img src="./images/N4.png" alt="GIÀY NIKE BLAZER MID '77 VINTAGE - UNIVERSITY RED">
+                    <span class="discount-badge">-30%</span>
+                    <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                </div>
+                <h3 class="flash-title">NIKE BLAZER MID '77 VINTAGE - UNIVERSITY RED</h3>
+                <div class="flash-price">
+                    <span class="original-price">3099000</span>
+                    <span class="sale-price">2190000</span>
+                </div>
+                <button class="add-to-cart-btn">Thêm vào giỏ</button>
+            </div>
+
+            <div class="product-card" data-name="GIÀY NIKE CALM MULE BLACK" data-price="799000" data-id="13" data-type="giày thể thao Nike">
+                <div class="flash-image-container">
+                    <img src="./images/N5.png" alt="GIÀY NIKE CALM MULE BLACK">
+                    <span class="discount-badge">-18%</span>
+                    <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                </div>
+                <h3 class="flash-title">VỢT CẦU LÔNG VNB TC88B</h3>
+                <div class="flash-price">
+                    <span class="original-price">2059000</span>
+                    <span class="sale-price">1690000</span>
+                </div>
+                <button class="add-to-cart-btn">Thêm vào giỏ</button>
+            </div>
+            
+            <div class="product-card" data-name="GIÀY NIKE DUNK HIGH ROYAL BLUE" data-price="698000" data-id="14" data-type="giày thể thao Nike">
+                <div class="flash-image-container">
+                    <img src="./images/N6.png" alt=" GIÀY NIKE DUNK HIGH ROYAL BLUE">
+                    <span class="discount-badge">-25%</span>
+                    <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                </div>
+                <h3 class="flash-title"> GIÀY NIKE DUNK HIGH ROYAL BLUE</h3>
+                <div class="flash-price">
+                    <span class="original-price">3500000</span>
+                    <span class="sale-price">2800000</span>
+                </div>
+                <button class="add-to-cart-btn">Thêm vào giỏ</button>
+            </div>
+            
+            <div class="product-card" data-name="GIÀY NIKE KILLSHOT 2 LIGHT BONE" data-price="529000" data-id="15" data-type="giày thể thao Nike">
+                <div class="flash-image-container">
+                    <img src="./images/N7.png" alt="GIÀY NIKE KILLSHOT 2 LIGHT BONE">
+                    <span class="discount-badge">-24%</span>
+                    <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                </div>
+                <h3 class="flash-title"> GIÀY NIKE KILLSHOT 2 LIGHT BONE</h3>
+                <div class="flash-price">
+                    <span class="original-price">2890000</span>
+                    <span class="sale-price">2190000</span>
+                </div>
+                <button class="add-to-cart-btn">Thêm vào giỏ</button>
+            </div>
+
+            <div class="product-card" data-name="GIÀY NIKE FREE RN 5.0 BLACK / WHITE" data-price="5090000" data-id="16" data-type="giày thể thao Nike">
+                <div class="flash-image-container">
+                    <img src="./images/N8.png" alt="GIÀY NIKE FREE RN 5.0 BLACK / WHITE">
+                    <span class="discount-badge">-30%</span>
+                    <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                </div>
+                <h3 class="flash-title">NIKE FREE RN 5.0 BLACK / WHITE</h3>
+                <div class="flash-price">
+                    <span class="original-price">3199000</span>
+                    <span class="sale-price">2200000</span>
+                </div>
+                <button class="add-to-cart-btn">Thêm vào giỏ</button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+          <div class="footer-columns">
+      
+              <div class="footer-column-header">
+                <h2>G2 SNEAKER</h2>
+                  </div>
+                    <div class="column-content">
+                      <p>Chuyên cung cấp giảy chính hãng với chất lượng hàng đầu. Cam kết 100% sản phẩm authentic.</p>
+                        <div class="media-icon-container">
+                          <a href="#" class="media-icon"><i class="fa-brands fa-facebook" style="margin-top: 10px;"></i></a>
+                          <a href="#" class="media-icon"><i class="fa-brands fa-instagram" style="margin-top: 10px;"></i></a>
+                          <a href="#" class="media-icon"><i class="fa-brands fa-square-twitter" style="margin-top: 10px;"></i></a>
+                          <a href="#" class="media-icon"><i class="fa-brands fa-shopify" style="margin-top: 10px;"></i></a>
+                    </div>
+                  </div>
+              </div>
+                  
+              <div class="footer-columns">
+                <div class="footer-column-header">
+                  <h2>DANH MỤC</h2>
+                </div>
+                <div class="column-content">
+                  <ul>
+                    <li><a class="effect" href="#">Giày Flash Sale</a></li>
+                    <li><a class="effect" href="#">Giày Thể Thao Nam</a></li>
+                    <li><a class="effect" href="#">Giày Thể Thao Nữ</a></li>
+                  </ul>
+                </div>   
+              </div>
+      
+              <div class="footer-columns">
+                <div class="footer-column-header">
+                  <h2>HỖ TRỢ</h2>
+                </div>
+                <div class="column-content">
+                  <ul>
+                    <li><a class="effect" href="#">Chính sách đổi trả</a></li>
+                    <li><a class="effect" href="#">Hướng dẫn mua hàng</a></li>
+                    <li><a class="effect" href="#">Chính sách bảo mật</a></li>
+                    <li><a class="effect" href="#">Điều khoản sử dụng</a></li>
+                    <li><a class="effect" href="#">Câu hỏi thường gặp</a></li>
+                  </ul>
+                </div>
+              </div>
+      
+              <div class="footer-columns">
+                <div class="footer-column-header">
+                  <h2>LIÊN HỆ</h2>
+                </div>
+                <div class="column-content">
+                  <ul>
+                    <li><i class="connect-icon fas fa-map-marker-alt"></i> Đường 3 Tháng 2, Xuân Khánh, Ninh Kiều, Cần Thơ</li>
+                    <li><i class="connect-icon fas fa-phone"></i> 123 456 789 (8:00 - 18:00)</li>
+                    <li><i class="connect-icon fas fa-envelope"></i>contact@G2.vn</li>
+                  </ul>
+                </div>
+              </div>
+              
+              <div class="footer-columns">
+                <div class="footer-column-header">
+                  <h2>THANH TOÁN</h2>
+                </div>
+                <div class="column-content">
+                  <ul>
+                    <li><a href="#" class="effect"><img src="../asset/gioi_thieu/vnpay_logo.webp" alt="VNPAY" style="width:100px;height:auto;border-radius:10px;box-shadow:0 2px 16px rgba(0,0,0,0.13);"></a></li>
+                    <li><a href="#" class="effect"><img src="../asset/gioi_thieu/Logo_ninjavan.webp" alt="ninja" style="width:120px;height:auto;border-radius:10px;box-shadow:0 2px 16px rgba(0,0,0,0.13);"></a></li>
+                    <li><a href="#" class="effect" class="next"><img src="../asset/gioi_thieu/momopay.webp" alt="mm" style="width:70px;height:auto;border-radius:10px;box-shadow:0 2px 16px rgba(0,0,0,0.13);"></a></li>
+                    <li><a href="#" class="effect"><img src="../asset/gioi_thieu/shopeepay_logo.webp" alt="sp" style="width:100px;height:auto;border-radius:10px;box-shadow:0 2px 16px rgba(0,0,0,0.13);"></a></li>
+                    <li><a href="#" class="effect"><img src="../asset/gioi_thieu/logo_zalopay_2.webp" alt="zalo" style="width:100px;height:auto;border-radius:5px;box-shadow:0 2px 16px rgba(0,0,0,0.13);"></a></li>
+                  </ul>
+                </div>
+              </div>
+              </div>
+          </footer>
+      
+
+    <div id="favorite-message" class="favorite-message">Đã thêm vào mục yêu thích!</div>
+    <script src="sanpham.js" defer></script>
+
+    <script>
+	    const prices = document.querySelectorAll('.original-price, .sale-price');
+	    prices.forEach(priceEl => { 
+		    let raw = priceEl.innerText.replace(/[^\d]/g, ''); 
+		    if (raw) {
+			    priceEl.innerText = Number(raw).toLocaleString('vi-VN', {style: 'currency', currency: 'VND'});}
+	        });
+	    window.addEventListener('load', addEventToAllCartButtons, false);  //BOM event
+    </script>
+
+</body>
+</html>
